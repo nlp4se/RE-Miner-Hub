@@ -1,0 +1,83 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="amqp" />
+          <option value="asgiref" />
+          <option value="attrs" />
+          <option value="billiard" />
+          <option value="black" />
+          <option value="celery" />
+          <option value="certifi" />
+          <option value="cfgv" />
+          <option value="charset-normalizer" />
+          <option value="click" />
+          <option value="click-didyoumean" />
+          <option value="click-plugins" />
+          <option value="click-repl" />
+          <option value="colorama" />
+          <option value="cron-descriptor" />
+          <option value="distlib" />
+          <option value="Django" />
+          <option value="django-celery-beat" />
+          <option value="django-cors-headers" />
+          <option value="django-timezone-field" />
+          <option value="djangorestframework" />
+          <option value="djangorestframework_simplejwt" />
+          <option value="dotenv" />
+          <option value="drf-spectacular" />
+          <option value="et_xmlfile" />
+          <option value="filelock" />
+          <option value="google-play-scraper" />
+          <option value="identify" />
+          <option value="idna" />
+          <option value="inflection" />
+          <option value="iniconfig" />
+          <option value="isort" />
+          <option value="jsonschema" />
+          <option value="jsonschema-specifications" />
+          <option value="kombu" />
+          <option value="mypy-extensions" />
+          <option value="nodeenv" />
+          <option value="numpy" />
+          <option value="openpyxl" />
+          <option value="packaging" />
+          <option value="pandas" />
+          <option value="pathspec" />
+          <option value="platformdirs" />
+          <option value="pluggy" />
+          <option value="praw" />
+          <option value="prawcore" />
+          <option value="pre_commit" />
+          <option value="prompt_toolkit" />
+          <option value="PyJWT" />
+          <option value="pytest" />
+          <option value="pytest-django" />
+          <option value="python-crontab" />
+          <option value="python-dateutil" />
+          <option value="python-dotenv" />
+          <option value="pytz" />
+          <option value="PyYAML" />
+          <option value="redis" />
+          <option value="referencing" />
+          <option value="requests" />
+          <option value="rpds-py" />
+          <option value="six" />
+          <option value="sqlparse" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+          <option value="update-checker" />
+          <option value="uritemplate" />
+          <option value="urllib3" />
+          <option value="vine" />
+          <option value="virtualenv" />
+          <option value="wcwidth" />
+          <option value="websocket-client" />
+          <option value="psycopg" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

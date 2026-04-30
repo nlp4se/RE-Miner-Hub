@@ -32,7 +32,7 @@ class FeatureService:
         feature_service = FeatureService()
         return feature_service.format_features(sentence, ner_results)
 
-    def extract_feature_from_sentence(self, feature_model, sentence):
+    def extract_features_from_sentence(self, feature_model, sentence):
         features = []
         if feature_model == "transfeatex":
             logging.info(f"Using Transfeatex for feature extraction in sentence {sentence}")
@@ -40,10 +40,9 @@ class FeatureService:
         else:
             features = self.analyze_sentence_with_tfrex(feature_model, sentence)
         if features is not None and len(features) > 0:
-            feature = features[0]
-            return FeatureDTO(feature=feature, languageModel=LanguageModelDTO(modelName=feature_model))
+            return FeatureDTO(features=features, languageModel=LanguageModelDTO(modelName=feature_model))
         else:
-            return FeatureDTO(feature="", languageModel=LanguageModelDTO(modelName=feature_model))
+            return FeatureDTO(features=[], languageModel=LanguageModelDTO(modelName=feature_model))
     def format_features(self, text, ner_results):
         features = []
         current_feature = ""

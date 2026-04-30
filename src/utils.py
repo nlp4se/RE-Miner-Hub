@@ -13,8 +13,8 @@ def extractReviewDTOsFromJson(reviews_dict):
     review_dto_list = []
     logger.info(reviews_dict)
     for review in reviews_dict:
-        id = review.get('reviewId')
-        body = review.get('review')
+        id = review.get('review_id')
+        body = review.get('content')
         sentences_json = review.get('sentences')
         sentences = []
         if sentences_json is not None:

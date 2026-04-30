@@ -30,11 +30,11 @@ def analyze_sentence_sentiments(sentiment_model, sentence: SentenceDTO):
 def analyze_sentence_features(feature_model, sentence):
     feature_service = FeatureService()
     start_time = time.time()
-    feature = feature_service.extract_feature_from_sentence(feature_model, sentence.text)
+    features = feature_service.extract_features_from_sentence(feature_model, sentence.text)
     end_time = time.time()
-    feature.extraction_time = end_time - start_time
-    feature.feature = to_camel_case(feature.feature)
-    sentence.featureData = feature
+    features.extraction_time = end_time - start_time
+    features.features = [to_camel_case(f) for f in features.features]
+    sentence.featureData = features
     return sentence
 
 def analyze_sentence_polarity(polarity_model, sentence):

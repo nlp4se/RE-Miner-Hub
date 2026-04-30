@@ -4,13 +4,13 @@ from src.dto.SentenceDTO import SentenceDTO
 nltk.download('punkt_tab')
 
 def add_sentences_to_review(review):
-    sentences = split_review(review.review)
+    sentences = split_review(review.content)
     try:
         if len(review.sentences) >= 0:
             for index, sentence in enumerate(sentences):
                 review.sentences[index].text = sentence
     except IndexError:  # TODO check this bug
-        sentence_id = f"{review.reviewId}_{index + 1}"
+        sentence_id = f"{review.review_id}_{index + 1}"
         review.sentences.append(SentenceDTO(id=sentence_id,
                                             featureData=None,
                                             sentimentData=None,
@@ -29,9 +29,9 @@ def check_review_splitting(review):
 
 
 def extend_and_split_review(review):
-    sentences = split_review(review.review)
+    sentences = split_review(review.content)
     for index, sentence in enumerate(sentences):
-        sentence_id = f"{review.reviewId}_{index}"
+        sentence_id = f"{review.review_id}_{index}"
         text = sentence
         review.sentences.append(SentenceDTO(id=sentence_id, featureData=None, sentimentData=None, polarityData=None, typeData=None, topicData=None, text=text))
 

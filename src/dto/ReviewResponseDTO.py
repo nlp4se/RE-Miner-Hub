@@ -4,15 +4,15 @@ from datetime import timedelta
 
 class ReviewResponseDTO:
     def __init__(self, id: str, review: str, sentences: List[SentenceDTO], extraction_time: Optional[timedelta] = None):
-        self.reviewId = id
-        self.review = review
+        self.review_id = id
+        self.content = review
         self.sentences = sentences
         self.extraction_time = extraction_time
 
     def to_dict(self):
         return {
             "extractionTime": self.extraction_time.total_seconds() if self.extraction_time else None,
-            "reviewId": self.reviewId,
-            "review": self.review,
+            "review_id": self.review_id,
+            "content": self.content,
             "sentences": [sentence.to_dict() for sentence in self.sentences]
         }
